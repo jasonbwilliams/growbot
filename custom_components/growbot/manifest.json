@@ -1,0 +1,15 @@
+{
+  "domain": "growbot",
+  "name": "Growbot",
+  "after_dependencies": ["esphome"],
+  "codeowners": ["@jasonbwilliams"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com/jasonbwilliams/growbot",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/jasonbwilliams/growbot/issues",
+  "requirements": ["xiaomi-ble>=0.30.0"],
+  "version": "0.1.0",
+  "zeroconf": ["_esphomelib._tcp.local."]
+}

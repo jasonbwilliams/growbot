@@ -1,0 +1,26 @@
+{
+  "config": {
+    "flow_title": "Growbot {name}",
+    "step": {
+      "user": {
+        "title": "Select growbot devices",
+        "description": "Choose the growbot ESPHome Bluetooth proxies to integrate. Only proxies that are online with Bluetooth Proxy enabled (and added via the ESPHome integration) are listed.",
+        "data": {
+          "selected_growbots": "Growbot devices"
+        }
+      },
+      "select_miflora": {
+        "title": "Select miflora sensors",
+        "description": "Choose the miflora plant sensors detected by \"{growbot}\". If a sensor is missing, give passive scanning a few seconds and re-open this step.",
+        "data": {
+          "miflora": "miflora devices"
+        }
+      }
+    },
+    "abort": {
+      "not_growbot": "This ESPHome device is not a growbot device.",
+      "no_devices_found": "No growbot Bluetooth proxies were found. Make sure your growbot ESPHome device is online, has Bluetooth Proxy enabled, and has been added via the ESPHome integration.",
+      "already_configured": "This device is already configured."
+    }
+  }
+}
